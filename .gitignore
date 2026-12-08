@@ -1,0 +1,7 @@
+private/
+local/
+*.log
+*.macro
+!artifacts/
+!artifacts/Butterfly-App-Launch-v1.0.macro
+__pycache__/

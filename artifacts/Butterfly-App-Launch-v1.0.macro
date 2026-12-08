@@ -1,0 +1,125 @@
+{
+  "globalVariables": [],
+  "macro": {
+    "aiGenerated": 0,
+    "breakpoints": [],
+    "disabledTimestamp": 0,
+    "exportedActionBlocks": [],
+    "exportedSharedScenes": [],
+    "forceEvenIfNotEnabledTimestamp": 0,
+    "isActionBlock": false,
+    "isExtra": false,
+    "isFavourite": false,
+    "lastEditedTimestamp": 1796745600000,
+    "localVariableSeparators": [],
+    "localVariables": [],
+    "localVarsAlphabetical": true,
+    "loggingLevel": 0,
+    "m_GUID": 193872410513001,
+    "m_actionList": [
+      {
+        "disableLogging": false,
+        "m_SIGUID": 1101,
+        "m_classType": "LogAction",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false,
+        "logLevel": "STANDARD",
+        "logMacro": false,
+        "m_logText": "BMX | APP_LAUNCH | REQUESTED",
+        "m_comment": ""
+      },
+      {
+        "disableLogging": false,
+        "m_SIGUID": 1102,
+        "m_classType": "LaunchActivityAction",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false,
+        "m_applicationName": "ButterflyMX",
+        "m_excludeFromRecents": false,
+        "m_packageToLaunch": "com.butterflymx.butterflymx",
+        "m_startNew": false,
+        "m_userSerial": -1,
+        "m_workProfile": false,
+        "option": 0
+      },
+      {
+        "disableLogging": false,
+        "m_SIGUID": 1103,
+        "m_classType": "PauseAction",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false,
+        "m_delayInMilliSeconds": 0,
+        "m_delayInSeconds": 3,
+        "m_useAlarm": false,
+        "unitForVariables": 0
+      },
+      {
+        "disableLogging": false,
+        "m_SIGUID": 1104,
+        "m_classType": "LogAction",
+        "m_constraintList": [
+          {
+            "disableLogging": false,
+            "m_SIGUID": 1105,
+            "m_classType": "ActiveApplicationConstraint",
+            "m_constraintList": [],
+            "m_isDisabled": false,
+            "m_isOrCondition": false,
+            "m_active": true,
+            "m_applicationNameList": [
+              "ButterflyMX"
+            ],
+            "m_foreground": true,
+            "m_packageNameList": [
+              "com.butterflymx.butterflymx"
+            ],
+            "mechanismOption": 0,
+            "usePackageNameOption": 0,
+            "m_comment": ""
+          }
+        ],
+        "m_isDisabled": false,
+        "m_isOrCondition": false,
+        "logLevel": "STANDARD",
+        "logMacro": false,
+        "m_logText": "BMX | FOREGROUND | OBSERVED",
+        "m_comment": ""
+      },
+      {
+        "disableLogging": false,
+        "m_SIGUID": 1106,
+        "m_classType": "LogAction",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false,
+        "logLevel": "STANDARD",
+        "logMacro": false,
+        "m_logText": "BMX | END | app launch requested; native log distinguishes skipped foreground check; manual access only",
+        "m_comment": ""
+      }
+    ],
+    "m_category": "Utilities",
+    "m_completed": true,
+    "m_constraintList": [],
+    "m_description": "Recovery v1.0 candidate. Manual shortcut launches official app; no access action. Import disabled. Foreground observation is conditional, not proof of access readiness or outcome.",
+    "m_descriptionOpen": false,
+    "m_enabled": false,
+    "m_excludeLog": false,
+    "m_headingColor": 0,
+    "m_isOrCondition": false,
+    "m_name": "Butterfly - App Launch v1.0",
+    "m_triggerList": [
+      {
+        "disableLogging": false,
+        "m_SIGUID": 1107,
+        "m_classType": "ShortcutTrigger",
+        "m_constraintList": [],
+        "m_isDisabled": false,
+        "m_isOrCondition": false
+      }
+    ]
+  }
+}
